@@ -1,0 +1,136 @@
+{
+  "layout": {
+    "input": {
+      "riseIn": 30,
+      "widthIn": 36,
+      "slopeRun": 12,
+      "shape": "straight",
+      "profile": "ADA2010",
+      "railOffsetIn": 3.5,
+      "landingLenIn": 60
+    },
+    "profile": "ADA2010",
+    "profileName": "2010 ADA Standards for Accessible Design (DOJ, effective March 15, 2012), section 405",
+    "shape": "straight",
+    "slopeRun": 12,
+    "riseIn": 30,
+    "widthIn": 36,
+    "outsideWidthIn": 43,
+    "railOffsetIn": 3.5,
+    "runs": [
+      {
+        "index": 1,
+        "riseIn": 30,
+        "lengthIn": 360,
+        "widthIn": 36
+      }
+    ],
+    "landings": [
+      {
+        "kind": "bottom",
+        "lengthIn": 60,
+        "widthIn": 36
+      },
+      {
+        "kind": "top",
+        "lengthIn": 60,
+        "widthIn": 36
+      }
+    ],
+    "footprint": {
+      "lengthIn": 480,
+      "widthIn": 43
+    },
+    "path": [
+      {
+        "type": "landing",
+        "ref": 0,
+        "startHeightIn": 0,
+        "endHeightIn": 0,
+        "lengthIn": 60
+      },
+      {
+        "type": "run",
+        "ref": 0,
+        "startHeightIn": 0,
+        "endHeightIn": 30,
+        "lengthIn": 360
+      },
+      {
+        "type": "landing",
+        "ref": 1,
+        "startHeightIn": 30,
+        "endHeightIn": 30,
+        "lengthIn": 60
+      }
+    ],
+    "notes": [
+      "Check door landing and threshold with the builder (ADA 404 is not coded here).",
+      "Keep the deck level across the ramp: cross slope not steeper than 1:48 (ADA 405.3). The tool cannot check it.",
+      "ADA does not cover a private home. The ADA values are used here as a common reference."
+    ]
+  },
+  "rules": {
+    "profile": "ADA2010",
+    "profileName": "2010 ADA Standards for Accessible Design (DOJ, effective March 15, 2012), section 405",
+    "rules": [
+      {
+        "id": "RAMP001",
+        "title": "Slope not steeper than 1:12",
+        "source": "2010 ADA Standards",
+        "section": "405.2",
+        "status": "PASS",
+        "detail": "All runs 1:12"
+      },
+      {
+        "id": "RAMP002",
+        "title": "Rise per run 30 in max",
+        "source": "2010 ADA Standards",
+        "section": "405.6",
+        "status": "PASS",
+        "detail": "Rise split into 1 run(s) of 30 in"
+      },
+      {
+        "id": "RAMP003",
+        "title": "Landings top, bottom, and between runs",
+        "source": "2010 ADA Standards",
+        "section": "405.7",
+        "status": "PASS",
+        "detail": "Needs 60 in long, as wide as the widest run; 60x60 in at a turn"
+      },
+      {
+        "id": "RAMP004",
+        "title": "Clear width 36 in min between handrails",
+        "source": "2010 ADA Standards",
+        "section": "405.5",
+        "status": "PASS",
+        "detail": "Clear width 36 in"
+      },
+      {
+        "id": "RAMP005",
+        "title": "Handrails both sides, top 34 to 38 in",
+        "source": "2010 ADA Standards",
+        "section": "405.8, 505.4",
+        "status": "PASS",
+        "detail": "Rail height 36 in"
+      },
+      {
+        "id": "RAMP006",
+        "title": "Edge protection 2 in curb min at open edges",
+        "source": "2010 ADA Standards",
+        "section": "405.9",
+        "status": "PASS",
+        "detail": "Edge curb 3.5 in high on both sides"
+      },
+      {
+        "id": "RAMP007",
+        "title": "Cross slope 1:48 max",
+        "source": "2010 ADA Standards",
+        "section": "405.3",
+        "status": "NOTE",
+        "detail": "Builder keeps the deck level across. The tool cannot check it."
+      }
+    ],
+    "allPass": true
+  }
+}

@@ -1,0 +1,1441 @@
+{
+  "exitCode": 0,
+  "layout": {
+    "input": {
+      "riseIn": 6,
+      "widthIn": 36,
+      "slopeRun": 12,
+      "shape": "straight",
+      "profile": "ADA2010",
+      "railOffsetIn": 3.5,
+      "landingLenIn": 60
+    },
+    "profile": "ADA2010",
+    "profileName": "2010 ADA Standards for Accessible Design (DOJ, effective March 15, 2012), section 405",
+    "shape": "straight",
+    "slopeRun": 12,
+    "riseIn": 6,
+    "widthIn": 36,
+    "outsideWidthIn": 43,
+    "railOffsetIn": 3.5,
+    "runs": [
+      {
+        "index": 1,
+        "riseIn": 6,
+        "lengthIn": 72,
+        "widthIn": 36
+      }
+    ],
+    "landings": [
+      {
+        "kind": "bottom",
+        "lengthIn": 60,
+        "widthIn": 36
+      },
+      {
+        "kind": "top",
+        "lengthIn": 60,
+        "widthIn": 36
+      }
+    ],
+    "footprint": {
+      "lengthIn": 192,
+      "widthIn": 43
+    },
+    "path": [
+      {
+        "type": "landing",
+        "ref": 0,
+        "startHeightIn": 0,
+        "endHeightIn": 0,
+        "lengthIn": 60
+      },
+      {
+        "type": "run",
+        "ref": 0,
+        "startHeightIn": 0,
+        "endHeightIn": 6,
+        "lengthIn": 72
+      },
+      {
+        "type": "landing",
+        "ref": 1,
+        "startHeightIn": 6,
+        "endHeightIn": 6,
+        "lengthIn": 60
+      }
+    ],
+    "notes": [
+      "Check door landing and threshold with the builder (ADA 404 is not coded here).",
+      "Keep the deck level across the ramp: cross slope not steeper than 1:48 (ADA 405.3). The tool cannot check it.",
+      "ADA does not cover a private home. The ADA values are used here as a common reference."
+    ]
+  },
+  "rules": {
+    "profile": "ADA2010",
+    "profileName": "2010 ADA Standards for Accessible Design (DOJ, effective March 15, 2012), section 405",
+    "rules": [
+      {
+        "id": "RAMP001",
+        "title": "Slope not steeper than 1:12",
+        "source": "2010 ADA Standards",
+        "section": "405.2",
+        "status": "PASS",
+        "detail": "All runs 1:12"
+      },
+      {
+        "id": "RAMP002",
+        "title": "Rise per run 30 in max",
+        "source": "2010 ADA Standards",
+        "section": "405.6",
+        "status": "PASS",
+        "detail": "Rise split into 1 run(s) of 6 in"
+      },
+      {
+        "id": "RAMP003",
+        "title": "Landings top, bottom, and between runs",
+        "source": "2010 ADA Standards",
+        "section": "405.7",
+        "status": "PASS",
+        "detail": "Needs 60 in long, as wide as the widest run; 60x60 in at a turn"
+      },
+      {
+        "id": "RAMP004",
+        "title": "Clear width 36 in min between handrails",
+        "source": "2010 ADA Standards",
+        "section": "405.5",
+        "status": "PASS",
+        "detail": "Clear width 36 in"
+      },
+      {
+        "id": "RAMP006",
+        "title": "Edge protection 2 in curb min at open edges",
+        "source": "2010 ADA Standards",
+        "section": "405.9",
+        "status": "PASS",
+        "detail": "Edge curb 3.5 in high on both sides"
+      },
+      {
+        "id": "RAMP007",
+        "title": "Cross slope 1:48 max",
+        "source": "2010 ADA Standards",
+        "section": "405.3",
+        "status": "NOTE",
+        "detail": "Builder keeps the deck level across. The tool cannot check it."
+      }
+    ],
+    "allPass": true
+  },
+  "takeoff": {
+    "segments": [
+      {
+        "name": "Bottom landing",
+        "kind": "bottom",
+        "lengthIn": 60,
+        "widthIn": 36,
+        "joists": 3,
+        "joistLengthIn": 60,
+        "postsPerSide": 2,
+        "postLengthsIn": [
+          36,
+          36
+        ],
+        "deckBoards": 11,
+        "deckBoardLengthIn": 36,
+        "railsPerSide": 0,
+        "railLengthIn": 0,
+        "curbsPerSide": 1,
+        "curbLengthIn": 60
+      },
+      {
+        "name": "Run 1",
+        "kind": "run",
+        "lengthIn": 72,
+        "widthIn": 36,
+        "joists": 3,
+        "joistLengthIn": 72,
+        "postsPerSide": 2,
+        "postLengthsIn": [
+          36,
+          40
+        ],
+        "deckBoards": 13,
+        "deckBoardLengthIn": 36,
+        "railsPerSide": 1,
+        "railLengthIn": 72,
+        "curbsPerSide": 1,
+        "curbLengthIn": 72
+      },
+      {
+        "name": "Top landing",
+        "kind": "top",
+        "lengthIn": 60,
+        "widthIn": 36,
+        "joists": 3,
+        "joistLengthIn": 60,
+        "postsPerSide": 2,
+        "postLengthsIn": [
+          42,
+          42
+        ],
+        "deckBoards": 11,
+        "deckBoardLengthIn": 36,
+        "railsPerSide": 0,
+        "railLengthIn": 0,
+        "curbsPerSide": 1,
+        "curbLengthIn": 60
+      }
+    ],
+    "totals": {
+      "joists": 9,
+      "posts": 12,
+      "deckBoards": 35,
+      "rails": 2,
+      "curbs": 6,
+      "deckBoardIn": 1260,
+      "deckBoardInWithWaste": 1386,
+      "railIn": 144,
+      "railInWithWaste": 158.5,
+      "curbIn": 384
+    },
+    "materials": [
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "count": 9,
+        "linearIn": 576,
+        "linearInWithWaste": 576
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "count": 12,
+        "linearIn": 464,
+        "linearInWithWaste": 464
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "count": 35,
+        "linearIn": 1260,
+        "linearInWithWaste": 1386
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "count": 2,
+        "linearIn": 144,
+        "linearInWithWaste": 158.5
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "count": 6,
+        "linearIn": 384,
+        "linearInWithWaste": 384
+      }
+    ],
+    "assumptions": {
+      "joistSpacingIn": 16,
+      "postSpacingIn": 48,
+      "joistNominal": "2x8",
+      "postNominal": "4x4",
+      "deckBoard": "5/4x6",
+      "deckBoardActualWidthIn": 5.5,
+      "deckGapIn": 0.25,
+      "railHeightIn": 36,
+      "railNominal": "2x4",
+      "curbNominal": "2x4",
+      "edgeCurbHeightIn": 3.5,
+      "stockLengthsIn": [
+        96,
+        120,
+        144,
+        192
+      ],
+      "waste": 0.1
+    },
+    "note": "Sizes are placeholders, not a design."
+  },
+  "cutList": {
+    "pieces": [
+      {
+        "id": "J1",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Bottom landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J2",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Bottom landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J3",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Bottom landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P1",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Bottom landing L",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P2",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Bottom landing L",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P3",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Bottom landing R",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P4",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Bottom landing R",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D1",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D2",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D3",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D4",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D5",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D6",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D7",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D8",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D9",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D10",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D11",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C1",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Bottom landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C2",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Bottom landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J4",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 1",
+        "lengthIn": 72,
+        "cutsIn": [
+          72
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J5",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 1",
+        "lengthIn": 72,
+        "cutsIn": [
+          72
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J6",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 1",
+        "lengthIn": 72,
+        "cutsIn": [
+          72
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P5",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P6",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P7",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P8",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D12",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D13",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D14",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D15",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D16",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D17",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D18",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D19",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D20",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D21",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D22",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D23",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D24",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "H1",
+        "member": "handrail",
+        "nominal": "2x4",
+        "from": "Run 1",
+        "lengthIn": 72,
+        "cutsIn": [
+          72
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "H2",
+        "member": "handrail",
+        "nominal": "2x4",
+        "from": "Run 1",
+        "lengthIn": 72,
+        "cutsIn": [
+          72
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C3",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Run 1",
+        "lengthIn": 72,
+        "cutsIn": [
+          72
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C4",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Run 1",
+        "lengthIn": 72,
+        "cutsIn": [
+          72
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J7",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Top landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J8",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Top landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J9",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Top landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P9",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Top landing L",
+        "lengthIn": 42,
+        "cutsIn": [
+          42
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P10",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Top landing L",
+        "lengthIn": 42,
+        "cutsIn": [
+          42
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P11",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Top landing R",
+        "lengthIn": 42,
+        "cutsIn": [
+          42
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P12",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Top landing R",
+        "lengthIn": 42,
+        "cutsIn": [
+          42
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D25",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D26",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D27",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D28",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D29",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D30",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D31",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D32",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D33",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D34",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D35",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C5",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Top landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C6",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Top landing",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      }
+    ],
+    "stock": [
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 144,
+        "cutsIn": [
+          72,
+          72
+        ],
+        "pieceIds": [
+          "J4",
+          "J5"
+        ],
+        "usedIn": 144,
+        "offcutIn": 0
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          72,
+          60,
+          60
+        ],
+        "pieceIds": [
+          "J6",
+          "J1",
+          "J2"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          60,
+          60,
+          60
+        ],
+        "pieceIds": [
+          "J3",
+          "J7",
+          "J8"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 96,
+        "cutsIn": [
+          60
+        ],
+        "pieceIds": [
+          "J9"
+        ],
+        "usedIn": 60,
+        "offcutIn": 36
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          42,
+          42,
+          42,
+          42
+        ],
+        "pieceIds": [
+          "P9",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        "usedIn": 168,
+        "offcutIn": 24
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "P6",
+          "P8",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "usedIn": 188,
+        "offcutIn": 4
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 120,
+        "cutsIn": [
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "P4",
+          "P5",
+          "P7"
+        ],
+        "usedIn": 108,
+        "offcutIn": 12
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "D6",
+          "D7",
+          "D8",
+          "D9",
+          "D10"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "D16",
+          "D17",
+          "D18",
+          "D19",
+          "D20"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "D21",
+          "D22",
+          "D23",
+          "D24",
+          "D25"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "D26",
+          "D27",
+          "D28",
+          "D29",
+          "D30"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          36,
+          36,
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "D31",
+          "D32",
+          "D33",
+          "D34",
+          "D35"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 144,
+        "cutsIn": [
+          72,
+          72
+        ],
+        "pieceIds": [
+          "C3",
+          "C4"
+        ],
+        "usedIn": 144,
+        "offcutIn": 0
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          60,
+          60,
+          60
+        ],
+        "pieceIds": [
+          "C1",
+          "C2",
+          "C5"
+        ],
+        "usedIn": 180,
+        "offcutIn": 12
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 96,
+        "cutsIn": [
+          60
+        ],
+        "pieceIds": [
+          "C6"
+        ],
+        "usedIn": 60,
+        "offcutIn": 36
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 144,
+        "cutsIn": [
+          72,
+          72
+        ],
+        "pieceIds": [
+          "H1",
+          "H2"
+        ],
+        "usedIn": 144,
+        "offcutIn": 0
+      }
+    ],
+    "stockSummary": [
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 144,
+        "count": 1
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "count": 2
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 96,
+        "count": 1
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "count": 2
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 120,
+        "count": 1
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "count": 7
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 144,
+        "count": 1
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "count": 1
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 96,
+        "count": 1
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 144,
+        "count": 1
+      }
+    ],
+    "totalPieces": 64,
+    "totalCuts": 64,
+    "totalStock": 18,
+    "note": "Sizes are placeholders, not a design. Saw kerf is not counted."
+  },
+  "demo": [
+    "Ramp for 6 in rise, 36 in clear width, straight, profile ADA2010",
+    "Run 1: rise 6.0 in, length 72 in (6 ft 0 in), slope 1:12",
+    "Landings: bottom 60x36 in, top 60x36 in      Footprint: 192 x 43 in",
+    "RAMP001 PASS  Slope not steeper than 1:12 (2010 ADA Standards 405.2). All runs 1:12",
+    "RAMP002 PASS  Rise per run 30 in max (2010 ADA Standards 405.6). Rise split into 1 run(s) of 6 in",
+    "RAMP003 PASS  Landings top, bottom, and between runs (2010 ADA Standards 405.7). Needs 60 in long, as wide as the widest run; 60x60 in at a turn",
+    "RAMP004 PASS  Clear width 36 in min between handrails (2010 ADA Standards 405.5). Clear width 36 in",
+    "RAMP006 PASS  Edge protection 2 in curb min at open edges (2010 ADA Standards 405.9). Edge curb 3.5 in high on both sides",
+    "RAMP007 NOTE  Cross slope 1:48 max (2010 ADA Standards 405.3). Builder keeps the deck level across. The tool cannot check it.",
+    "Note: Check door landing and threshold with the builder (ADA 404 is not coded here).",
+    "Cut list: 64 pieces   Stock: 18 boards",
+    "This is a planning aid. A qualified builder and the local code office decide the design. It is not a structural design. A qualified builder or designer and the local building code office decide dimensions, materials, footings, and permits. Codes differ by place and change over time.",
+    ""
+  ]
+}

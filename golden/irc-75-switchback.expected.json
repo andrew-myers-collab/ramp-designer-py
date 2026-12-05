@@ -1,0 +1,5695 @@
+{
+  "exitCode": 0,
+  "layout": {
+    "input": {
+      "riseIn": 75,
+      "widthIn": 40,
+      "slopeRun": 12,
+      "shape": "switchback",
+      "profile": "IRC",
+      "railOffsetIn": 3.5,
+      "landingLenIn": 36
+    },
+    "profile": "IRC",
+    "profileName": "International Residential Code, 2024 edition, R311.8 Ramps (confirm the edition your town uses)",
+    "shape": "switchback",
+    "slopeRun": 12,
+    "riseIn": 75,
+    "widthIn": 40,
+    "outsideWidthIn": 47,
+    "railOffsetIn": 3.5,
+    "runs": [
+      {
+        "index": 1,
+        "riseIn": 25,
+        "lengthIn": 300,
+        "widthIn": 40
+      },
+      {
+        "index": 2,
+        "riseIn": 25,
+        "lengthIn": 300,
+        "widthIn": 40
+      },
+      {
+        "index": 3,
+        "riseIn": 25,
+        "lengthIn": 300,
+        "widthIn": 40
+      }
+    ],
+    "landings": [
+      {
+        "kind": "bottom",
+        "lengthIn": 36,
+        "widthIn": 40
+      },
+      {
+        "kind": "turn",
+        "lengthIn": 36,
+        "widthIn": 84
+      },
+      {
+        "kind": "intermediate",
+        "lengthIn": 36,
+        "widthIn": 40
+      },
+      {
+        "kind": "top",
+        "lengthIn": 36,
+        "widthIn": 40
+      }
+    ],
+    "footprint": {
+      "lengthIn": 708,
+      "widthIn": 91
+    },
+    "path": [
+      {
+        "type": "landing",
+        "ref": 0,
+        "startHeightIn": 0,
+        "endHeightIn": 0,
+        "lengthIn": 36
+      },
+      {
+        "type": "run",
+        "ref": 0,
+        "startHeightIn": 0,
+        "endHeightIn": 25,
+        "lengthIn": 300
+      },
+      {
+        "type": "landing",
+        "ref": 1,
+        "startHeightIn": 25,
+        "endHeightIn": 25,
+        "lengthIn": 36
+      },
+      {
+        "type": "run",
+        "ref": 1,
+        "startHeightIn": 25,
+        "endHeightIn": 50,
+        "lengthIn": 300
+      },
+      {
+        "type": "landing",
+        "ref": 2,
+        "startHeightIn": 50,
+        "endHeightIn": 50,
+        "lengthIn": 36
+      },
+      {
+        "type": "run",
+        "ref": 2,
+        "startHeightIn": 50,
+        "endHeightIn": 75,
+        "lengthIn": 300
+      },
+      {
+        "type": "landing",
+        "ref": 3,
+        "startHeightIn": 75,
+        "endHeightIn": 75,
+        "lengthIn": 36
+      }
+    ],
+    "notes": [
+      "Check door landing and threshold with the builder (ADA 404 is not coded here).",
+      "Keep the deck level across the ramp: cross slope not steeper than 1:48 (ADA 405.3). The tool cannot check it.",
+      "The IRC edition in force differs by town. Confirm the edition and values with the code office."
+    ]
+  },
+  "rules": {
+    "profile": "IRC",
+    "profileName": "International Residential Code, 2024 edition, R311.8 Ramps (confirm the edition your town uses)",
+    "rules": [
+      {
+        "id": "RAMP001",
+        "title": "Slope not steeper than 1:12",
+        "source": "IRC 2024",
+        "section": "R311.8.1",
+        "status": "PASS",
+        "detail": "All runs 1:12"
+      },
+      {
+        "id": "RAMP002",
+        "title": "Rise per run 30 in max",
+        "source": "2010 ADA Standards",
+        "section": "405.6",
+        "status": "PASS",
+        "detail": "Rise split into 3 run(s) of 25, 25, 25 in; ADA value used as a planning limit, confirm with the code office"
+      },
+      {
+        "id": "RAMP003",
+        "title": "Landings top, bottom, and between runs",
+        "source": "IRC 2024",
+        "section": "R311.8.2",
+        "status": "PASS",
+        "detail": "Needs 36x36 in minimum"
+      },
+      {
+        "id": "RAMP004",
+        "title": "Clear width",
+        "source": "IRC 2024",
+        "section": "confirm with the code office",
+        "status": "NOTE",
+        "detail": "No IRC ramp width value is coded here; confirm with the code office. ADA 405.5 reference is 36 in; entered 40 in"
+      },
+      {
+        "id": "RAMP005",
+        "title": "Handrails",
+        "source": "IRC 2024",
+        "section": "R311.8.3",
+        "status": "NOTE",
+        "detail": "Ask the code office. Rail height 36 in"
+      },
+      {
+        "id": "RAMP006",
+        "title": "Edge protection",
+        "source": "IRC 2024",
+        "section": "confirm with the code office",
+        "status": "NOTE",
+        "detail": "No IRC value is coded here; confirm with the code office. Takeoff adds a 3.5 in edge curb"
+      },
+      {
+        "id": "RAMP007",
+        "title": "Cross slope 1:48 max",
+        "source": "2010 ADA Standards",
+        "section": "405.3",
+        "status": "NOTE",
+        "detail": "Builder keeps the deck level across. The tool cannot check it."
+      }
+    ],
+    "allPass": true
+  },
+  "takeoff": {
+    "segments": [
+      {
+        "name": "Bottom landing",
+        "kind": "bottom",
+        "lengthIn": 36,
+        "widthIn": 40,
+        "joists": 3,
+        "joistLengthIn": 36,
+        "postsPerSide": 1,
+        "postLengthsIn": [
+          36
+        ],
+        "deckBoards": 7,
+        "deckBoardLengthIn": 40,
+        "railsPerSide": 0,
+        "railLengthIn": 0,
+        "curbsPerSide": 1,
+        "curbLengthIn": 36
+      },
+      {
+        "name": "Run 1",
+        "kind": "run",
+        "lengthIn": 300,
+        "widthIn": 40,
+        "joists": 3,
+        "joistLengthIn": 300,
+        "postsPerSide": 7,
+        "postLengthsIn": [
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60
+        ],
+        "deckBoards": 53,
+        "deckBoardLengthIn": 40,
+        "railsPerSide": 1,
+        "railLengthIn": 300,
+        "curbsPerSide": 1,
+        "curbLengthIn": 300
+      },
+      {
+        "name": "Turn landing 1",
+        "kind": "turn",
+        "lengthIn": 36,
+        "widthIn": 84,
+        "joists": 6,
+        "joistLengthIn": 36,
+        "postsPerSide": 1,
+        "postLengthsIn": [
+          61
+        ],
+        "deckBoards": 7,
+        "deckBoardLengthIn": 84,
+        "railsPerSide": 0,
+        "railLengthIn": 0,
+        "curbsPerSide": 1,
+        "curbLengthIn": 36
+      },
+      {
+        "name": "Run 2",
+        "kind": "run",
+        "lengthIn": 300,
+        "widthIn": 40,
+        "joists": 3,
+        "joistLengthIn": 300,
+        "postsPerSide": 7,
+        "postLengthsIn": [
+          61,
+          65,
+          69,
+          73,
+          77,
+          81,
+          85
+        ],
+        "deckBoards": 53,
+        "deckBoardLengthIn": 40,
+        "railsPerSide": 1,
+        "railLengthIn": 300,
+        "curbsPerSide": 1,
+        "curbLengthIn": 300
+      },
+      {
+        "name": "Intermediate landing 1",
+        "kind": "intermediate",
+        "lengthIn": 36,
+        "widthIn": 40,
+        "joists": 3,
+        "joistLengthIn": 36,
+        "postsPerSide": 1,
+        "postLengthsIn": [
+          86
+        ],
+        "deckBoards": 7,
+        "deckBoardLengthIn": 40,
+        "railsPerSide": 0,
+        "railLengthIn": 0,
+        "curbsPerSide": 1,
+        "curbLengthIn": 36
+      },
+      {
+        "name": "Run 3",
+        "kind": "run",
+        "lengthIn": 300,
+        "widthIn": 40,
+        "joists": 3,
+        "joistLengthIn": 300,
+        "postsPerSide": 7,
+        "postLengthsIn": [
+          86,
+          90,
+          94,
+          98,
+          102,
+          106,
+          110
+        ],
+        "deckBoards": 53,
+        "deckBoardLengthIn": 40,
+        "railsPerSide": 1,
+        "railLengthIn": 300,
+        "curbsPerSide": 1,
+        "curbLengthIn": 300
+      },
+      {
+        "name": "Top landing",
+        "kind": "top",
+        "lengthIn": 36,
+        "widthIn": 40,
+        "joists": 3,
+        "joistLengthIn": 36,
+        "postsPerSide": 1,
+        "postLengthsIn": [
+          111
+        ],
+        "deckBoards": 7,
+        "deckBoardLengthIn": 40,
+        "railsPerSide": 0,
+        "railLengthIn": 0,
+        "curbsPerSide": 1,
+        "curbLengthIn": 36
+      }
+    ],
+    "totals": {
+      "joists": 24,
+      "posts": 50,
+      "deckBoards": 187,
+      "rails": 6,
+      "curbs": 14,
+      "deckBoardIn": 7788,
+      "deckBoardInWithWaste": 8566.875,
+      "railIn": 1800,
+      "railInWithWaste": 1980,
+      "curbIn": 2088
+    },
+    "materials": [
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "count": 24,
+        "linearIn": 3240,
+        "linearInWithWaste": 3240
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "count": 50,
+        "linearIn": 3654,
+        "linearInWithWaste": 3654
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "count": 187,
+        "linearIn": 7788,
+        "linearInWithWaste": 8566.875
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "count": 6,
+        "linearIn": 1800,
+        "linearInWithWaste": 1980
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "count": 14,
+        "linearIn": 2088,
+        "linearInWithWaste": 2088
+      }
+    ],
+    "assumptions": {
+      "joistSpacingIn": 16,
+      "postSpacingIn": 48,
+      "joistNominal": "2x8",
+      "postNominal": "4x4",
+      "deckBoard": "5/4x6",
+      "deckBoardActualWidthIn": 5.5,
+      "deckGapIn": 0.25,
+      "railHeightIn": 36,
+      "railNominal": "2x4",
+      "curbNominal": "2x4",
+      "edgeCurbHeightIn": 3.5,
+      "stockLengthsIn": [
+        96,
+        120,
+        144,
+        192
+      ],
+      "waste": 0.1
+    },
+    "note": "Sizes are placeholders, not a design."
+  },
+  "cutList": {
+    "pieces": [
+      {
+        "id": "J1",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J2",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J3",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P1",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Bottom landing L",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P2",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Bottom landing R",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D1",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D2",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D3",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D4",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D5",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D6",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D7",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Bottom landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C1",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C2",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Bottom landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J4",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 1",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J5",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 1",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J6",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 1",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "P3",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P4",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P5",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 44,
+        "cutsIn": [
+          44
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P6",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 48,
+        "cutsIn": [
+          48
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P7",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 52,
+        "cutsIn": [
+          52
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P8",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 56,
+        "cutsIn": [
+          56
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P9",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 L",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P10",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P11",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P12",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 44,
+        "cutsIn": [
+          44
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P13",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 48,
+        "cutsIn": [
+          48
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P14",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 52,
+        "cutsIn": [
+          52
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P15",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 56,
+        "cutsIn": [
+          56
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P16",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 1 R",
+        "lengthIn": 60,
+        "cutsIn": [
+          60
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D8",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D9",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D10",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D11",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D12",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D13",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D14",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D15",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D16",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D17",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D18",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D19",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D20",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D21",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D22",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D23",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D24",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D25",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D26",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D27",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D28",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D29",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D30",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D31",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D32",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D33",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D34",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D35",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D36",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D37",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D38",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D39",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D40",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D41",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D42",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D43",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D44",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D45",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D46",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D47",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D48",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D49",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D50",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D51",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D52",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D53",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D54",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D55",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D56",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D57",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D58",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D59",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D60",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "H1",
+        "member": "handrail",
+        "nominal": "2x4",
+        "from": "Run 1",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "H2",
+        "member": "handrail",
+        "nominal": "2x4",
+        "from": "Run 1",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "C3",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Run 1",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "C4",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Run 1",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J7",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Turn landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J8",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Turn landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J9",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Turn landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J10",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Turn landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J11",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Turn landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J12",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Turn landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P17",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Turn landing 1 L",
+        "lengthIn": 61,
+        "cutsIn": [
+          61
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P18",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Turn landing 1 R",
+        "lengthIn": 61,
+        "cutsIn": [
+          61
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D61",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Turn landing 1",
+        "lengthIn": 84,
+        "cutsIn": [
+          84
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D62",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Turn landing 1",
+        "lengthIn": 84,
+        "cutsIn": [
+          84
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D63",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Turn landing 1",
+        "lengthIn": 84,
+        "cutsIn": [
+          84
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D64",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Turn landing 1",
+        "lengthIn": 84,
+        "cutsIn": [
+          84
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D65",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Turn landing 1",
+        "lengthIn": 84,
+        "cutsIn": [
+          84
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D66",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Turn landing 1",
+        "lengthIn": 84,
+        "cutsIn": [
+          84
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D67",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Turn landing 1",
+        "lengthIn": 84,
+        "cutsIn": [
+          84
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C5",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Turn landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C6",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Turn landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J13",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 2",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J14",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 2",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J15",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 2",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "P19",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 L",
+        "lengthIn": 61,
+        "cutsIn": [
+          61
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P20",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 L",
+        "lengthIn": 65,
+        "cutsIn": [
+          65
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P21",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 L",
+        "lengthIn": 69,
+        "cutsIn": [
+          69
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P22",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 L",
+        "lengthIn": 73,
+        "cutsIn": [
+          73
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P23",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 L",
+        "lengthIn": 77,
+        "cutsIn": [
+          77
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P24",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 L",
+        "lengthIn": 81,
+        "cutsIn": [
+          81
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P25",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 L",
+        "lengthIn": 85,
+        "cutsIn": [
+          85
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P26",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 R",
+        "lengthIn": 61,
+        "cutsIn": [
+          61
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P27",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 R",
+        "lengthIn": 65,
+        "cutsIn": [
+          65
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P28",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 R",
+        "lengthIn": 69,
+        "cutsIn": [
+          69
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P29",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 R",
+        "lengthIn": 73,
+        "cutsIn": [
+          73
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P30",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 R",
+        "lengthIn": 77,
+        "cutsIn": [
+          77
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P31",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 R",
+        "lengthIn": 81,
+        "cutsIn": [
+          81
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P32",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 2 R",
+        "lengthIn": 85,
+        "cutsIn": [
+          85
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D68",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D69",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D70",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D71",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D72",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D73",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D74",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D75",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D76",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D77",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D78",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D79",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D80",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D81",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D82",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D83",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D84",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D85",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D86",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D87",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D88",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D89",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D90",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D91",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D92",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D93",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D94",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D95",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D96",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D97",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D98",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D99",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D100",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D101",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D102",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D103",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D104",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D105",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D106",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D107",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D108",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D109",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D110",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D111",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D112",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D113",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D114",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D115",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D116",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D117",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D118",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D119",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D120",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 2",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "H3",
+        "member": "handrail",
+        "nominal": "2x4",
+        "from": "Run 2",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "H4",
+        "member": "handrail",
+        "nominal": "2x4",
+        "from": "Run 2",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "C7",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Run 2",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "C8",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Run 2",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J16",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Intermediate landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J17",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Intermediate landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J18",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Intermediate landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P33",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Intermediate landing 1 L",
+        "lengthIn": 86,
+        "cutsIn": [
+          86
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P34",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Intermediate landing 1 R",
+        "lengthIn": 86,
+        "cutsIn": [
+          86
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D121",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Intermediate landing 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D122",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Intermediate landing 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D123",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Intermediate landing 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D124",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Intermediate landing 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D125",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Intermediate landing 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D126",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Intermediate landing 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D127",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Intermediate landing 1",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C9",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Intermediate landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C10",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Intermediate landing 1",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J19",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 3",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J20",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 3",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J21",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Run 3",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "P35",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 L",
+        "lengthIn": 86,
+        "cutsIn": [
+          86
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P36",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 L",
+        "lengthIn": 90,
+        "cutsIn": [
+          90
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P37",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 L",
+        "lengthIn": 94,
+        "cutsIn": [
+          94
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P38",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 L",
+        "lengthIn": 98,
+        "cutsIn": [
+          98
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P39",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 L",
+        "lengthIn": 102,
+        "cutsIn": [
+          102
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P40",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 L",
+        "lengthIn": 106,
+        "cutsIn": [
+          106
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P41",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 L",
+        "lengthIn": 110,
+        "cutsIn": [
+          110
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P42",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 R",
+        "lengthIn": 86,
+        "cutsIn": [
+          86
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P43",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 R",
+        "lengthIn": 90,
+        "cutsIn": [
+          90
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P44",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 R",
+        "lengthIn": 94,
+        "cutsIn": [
+          94
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P45",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 R",
+        "lengthIn": 98,
+        "cutsIn": [
+          98
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P46",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 R",
+        "lengthIn": 102,
+        "cutsIn": [
+          102
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P47",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 R",
+        "lengthIn": 106,
+        "cutsIn": [
+          106
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P48",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Run 3 R",
+        "lengthIn": 110,
+        "cutsIn": [
+          110
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D128",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D129",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D130",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D131",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D132",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D133",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D134",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D135",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D136",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D137",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D138",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D139",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D140",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D141",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D142",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D143",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D144",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D145",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D146",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D147",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D148",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D149",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D150",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D151",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D152",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D153",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D154",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D155",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D156",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D157",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D158",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D159",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D160",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D161",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D162",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D163",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D164",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D165",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D166",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D167",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D168",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D169",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D170",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D171",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D172",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D173",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D174",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D175",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D176",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D177",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D178",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D179",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D180",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Run 3",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "H5",
+        "member": "handrail",
+        "nominal": "2x4",
+        "from": "Run 3",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "H6",
+        "member": "handrail",
+        "nominal": "2x4",
+        "from": "Run 3",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "C11",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Run 3",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "C12",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Run 3",
+        "lengthIn": 300,
+        "cutsIn": [
+          150,
+          150
+        ],
+        "splice": true,
+        "note": "SPLICE: joint design by builder"
+      },
+      {
+        "id": "J22",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J23",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "J24",
+        "member": "joist",
+        "nominal": "2x8",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P49",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Top landing L",
+        "lengthIn": 111,
+        "cutsIn": [
+          111
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "P50",
+        "member": "post",
+        "nominal": "4x4",
+        "from": "Top landing R",
+        "lengthIn": 111,
+        "cutsIn": [
+          111
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D181",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D182",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D183",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D184",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D185",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D186",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "D187",
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "from": "Top landing",
+        "lengthIn": 40,
+        "cutsIn": [
+          40
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C13",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      },
+      {
+        "id": "C14",
+        "member": "edge curb",
+        "nominal": "2x4",
+        "from": "Top landing",
+        "lengthIn": 36,
+        "cutsIn": [
+          36
+        ],
+        "splice": false,
+        "note": ""
+      }
+    ],
+    "stock": [
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J4",
+          "J1"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J4",
+          "J2"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J5",
+          "J3"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J5",
+          "J7"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J6",
+          "J8"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J6",
+          "J9"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J13",
+          "J10"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J13",
+          "J11"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J14",
+          "J12"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J14",
+          "J16"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J15",
+          "J17"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J15",
+          "J18"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J19",
+          "J22"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J19",
+          "J23"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "J20",
+          "J24"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "J20"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "J21"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "J21"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          111,
+          81
+        ],
+        "pieceIds": [
+          "P49",
+          "P24"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          111,
+          81
+        ],
+        "pieceIds": [
+          "P50",
+          "P31"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          110,
+          77
+        ],
+        "pieceIds": [
+          "P41",
+          "P23"
+        ],
+        "usedIn": 187,
+        "offcutIn": 5
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          110,
+          77
+        ],
+        "pieceIds": [
+          "P48",
+          "P30"
+        ],
+        "usedIn": 187,
+        "offcutIn": 5
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          106,
+          86
+        ],
+        "pieceIds": [
+          "P40",
+          "P33"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          106,
+          86
+        ],
+        "pieceIds": [
+          "P47",
+          "P34"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          102,
+          90
+        ],
+        "pieceIds": [
+          "P39",
+          "P36"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          102,
+          90
+        ],
+        "pieceIds": [
+          "P46",
+          "P43"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          98,
+          94
+        ],
+        "pieceIds": [
+          "P38",
+          "P37"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          98,
+          94
+        ],
+        "pieceIds": [
+          "P45",
+          "P44"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          86,
+          86
+        ],
+        "pieceIds": [
+          "P35",
+          "P42"
+        ],
+        "usedIn": 172,
+        "offcutIn": 20
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          85,
+          85
+        ],
+        "pieceIds": [
+          "P25",
+          "P32"
+        ],
+        "usedIn": 170,
+        "offcutIn": 22
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          73,
+          73,
+          44
+        ],
+        "pieceIds": [
+          "P22",
+          "P29",
+          "P5"
+        ],
+        "usedIn": 190,
+        "offcutIn": 2
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          69,
+          69,
+          52
+        ],
+        "pieceIds": [
+          "P21",
+          "P28",
+          "P7"
+        ],
+        "usedIn": 190,
+        "offcutIn": 2
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          65,
+          65,
+          61
+        ],
+        "pieceIds": [
+          "P20",
+          "P27",
+          "P17"
+        ],
+        "usedIn": 191,
+        "offcutIn": 1
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          61,
+          61,
+          61
+        ],
+        "pieceIds": [
+          "P18",
+          "P19",
+          "P26"
+        ],
+        "usedIn": 183,
+        "offcutIn": 9
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          60,
+          60,
+          56
+        ],
+        "pieceIds": [
+          "P9",
+          "P16",
+          "P8"
+        ],
+        "usedIn": 176,
+        "offcutIn": 16
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          56,
+          52,
+          48,
+          36
+        ],
+        "pieceIds": [
+          "P15",
+          "P14",
+          "P6",
+          "P1"
+        ],
+        "usedIn": 192,
+        "offcutIn": 0
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          48,
+          44,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "P13",
+          "P12",
+          "P4",
+          "P11"
+        ],
+        "usedIn": 172,
+        "offcutIn": 20
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 120,
+        "cutsIn": [
+          36,
+          36,
+          36
+        ],
+        "pieceIds": [
+          "P2",
+          "P3",
+          "P10"
+        ],
+        "usedIn": 108,
+        "offcutIn": 12
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          84,
+          84
+        ],
+        "pieceIds": [
+          "D61",
+          "D62"
+        ],
+        "usedIn": 168,
+        "offcutIn": 24
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          84,
+          84
+        ],
+        "pieceIds": [
+          "D63",
+          "D64"
+        ],
+        "usedIn": 168,
+        "offcutIn": 24
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          84,
+          84
+        ],
+        "pieceIds": [
+          "D65",
+          "D66"
+        ],
+        "usedIn": 168,
+        "offcutIn": 24
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          84,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D67",
+          "D1",
+          "D2"
+        ],
+        "usedIn": 164,
+        "offcutIn": 28
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D7",
+          "D8",
+          "D9",
+          "D10"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D11",
+          "D12",
+          "D13",
+          "D14"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D15",
+          "D16",
+          "D17",
+          "D18"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D19",
+          "D20",
+          "D21",
+          "D22"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D23",
+          "D24",
+          "D25",
+          "D26"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D27",
+          "D28",
+          "D29",
+          "D30"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D31",
+          "D32",
+          "D33",
+          "D34"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D35",
+          "D36",
+          "D37",
+          "D38"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D39",
+          "D40",
+          "D41",
+          "D42"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D43",
+          "D44",
+          "D45",
+          "D46"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D47",
+          "D48",
+          "D49",
+          "D50"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D51",
+          "D52",
+          "D53",
+          "D54"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D55",
+          "D56",
+          "D57",
+          "D58"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D59",
+          "D60",
+          "D68",
+          "D69"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D70",
+          "D71",
+          "D72",
+          "D73"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D74",
+          "D75",
+          "D76",
+          "D77"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D78",
+          "D79",
+          "D80",
+          "D81"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D82",
+          "D83",
+          "D84",
+          "D85"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D86",
+          "D87",
+          "D88",
+          "D89"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D90",
+          "D91",
+          "D92",
+          "D93"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D94",
+          "D95",
+          "D96",
+          "D97"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D98",
+          "D99",
+          "D100",
+          "D101"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D102",
+          "D103",
+          "D104",
+          "D105"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D106",
+          "D107",
+          "D108",
+          "D109"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D110",
+          "D111",
+          "D112",
+          "D113"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D114",
+          "D115",
+          "D116",
+          "D117"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D118",
+          "D119",
+          "D120",
+          "D121"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D122",
+          "D123",
+          "D124",
+          "D125"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D126",
+          "D127",
+          "D128",
+          "D129"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D130",
+          "D131",
+          "D132",
+          "D133"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D134",
+          "D135",
+          "D136",
+          "D137"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D138",
+          "D139",
+          "D140",
+          "D141"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D142",
+          "D143",
+          "D144",
+          "D145"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D146",
+          "D147",
+          "D148",
+          "D149"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D150",
+          "D151",
+          "D152",
+          "D153"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D154",
+          "D155",
+          "D156",
+          "D157"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D158",
+          "D159",
+          "D160",
+          "D161"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D162",
+          "D163",
+          "D164",
+          "D165"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D166",
+          "D167",
+          "D168",
+          "D169"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D170",
+          "D171",
+          "D172",
+          "D173"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D174",
+          "D175",
+          "D176",
+          "D177"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D178",
+          "D179",
+          "D180",
+          "D181"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D182",
+          "D183",
+          "D184",
+          "D185"
+        ],
+        "usedIn": 160,
+        "offcutIn": 32
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 96,
+        "cutsIn": [
+          40,
+          40
+        ],
+        "pieceIds": [
+          "D186",
+          "D187"
+        ],
+        "usedIn": 80,
+        "offcutIn": 16
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "C3",
+          "C1"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "C3",
+          "C2"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "C4",
+          "C5"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "C4",
+          "C6"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "C7",
+          "C9"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "C7",
+          "C10"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "C8",
+          "C13"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150,
+          36
+        ],
+        "pieceIds": [
+          "C8",
+          "C14"
+        ],
+        "usedIn": 186,
+        "offcutIn": 6
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "C11"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "C11"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "C12"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "C12"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H1"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H1"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H2"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H2"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H3"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H3"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H4"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H4"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H5"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H5"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H6"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "cutsIn": [
+          150
+        ],
+        "pieceIds": [
+          "H6"
+        ],
+        "usedIn": 150,
+        "offcutIn": 42
+      }
+    ],
+    "stockSummary": [
+      {
+        "member": "joist",
+        "nominal": "2x8",
+        "stockLengthIn": 192,
+        "count": 18
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 192,
+        "count": 19
+      },
+      {
+        "member": "post",
+        "nominal": "4x4",
+        "stockLengthIn": 120,
+        "count": 1
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 192,
+        "count": 48
+      },
+      {
+        "member": "deck board",
+        "nominal": "5/4x6",
+        "stockLengthIn": 96,
+        "count": 1
+      },
+      {
+        "member": "edge curb",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "count": 12
+      },
+      {
+        "member": "handrail",
+        "nominal": "2x4",
+        "stockLengthIn": 192,
+        "count": 12
+      }
+    ],
+    "totalPieces": 281,
+    "totalCuts": 302,
+    "totalStock": 111,
+    "note": "Sizes are placeholders, not a design. Saw kerf is not counted."
+  },
+  "demo": [
+    "Ramp for 75 in rise, 40 in clear width, switchback, profile IRC",
+    "Run 1: rise 25.0 in, length 300 in (25 ft 0 in), slope 1:12",
+    "Run 2: rise 25.0 in, length 300 in (25 ft 0 in), slope 1:12",
+    "Run 3: rise 25.0 in, length 300 in (25 ft 0 in), slope 1:12",
+    "Landings: bottom 36x40 in, turn 36x84 in, intermediate 36x40 in, top 36x40 in      Footprint: 708 x 91 in",
+    "RAMP001 PASS  Slope not steeper than 1:12 (IRC 2024 R311.8.1). All runs 1:12",
+    "RAMP002 PASS  Rise per run 30 in max (2010 ADA Standards 405.6). Rise split into 3 run(s) of 25, 25, 25 in; ADA value used as a planning limit, confirm with the code office",
+    "RAMP003 PASS  Landings top, bottom, and between runs (IRC 2024 R311.8.2). Needs 36x36 in minimum",
+    "RAMP004 NOTE  Clear width (IRC 2024 confirm with the code office). No IRC ramp width value is coded here; confirm with the code office. ADA 405.5 reference is 36 in; entered 40 in",
+    "RAMP005 NOTE  Handrails (IRC 2024 R311.8.3). Ask the code office. Rail height 36 in",
+    "RAMP006 NOTE  Edge protection (IRC 2024 confirm with the code office). No IRC value is coded here; confirm with the code office. Takeoff adds a 3.5 in edge curb",
+    "RAMP007 NOTE  Cross slope 1:48 max (2010 ADA Standards 405.3). Builder keeps the deck level across. The tool cannot check it.",
+    "Note: Check door landing and threshold with the builder (ADA 404 is not coded here).",
+    "Cut list: 281 pieces   Stock: 111 boards",
+    "This is a planning aid. A qualified builder and the local code office decide the design. It is not a structural design. A qualified builder or designer and the local building code office decide dimensions, materials, footings, and permits. Codes differ by place and change over time.",
+    ""
+  ]
+}
