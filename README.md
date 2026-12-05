@@ -1,5 +1,7 @@
 # ramp-designer-py
 
+[![ci](https://github.com/andrew-myers-collab/ramp-designer-py/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/ramp-designer-py/actions/workflows/ci.yml)
+
 > **WARNING: This is a planning aid, not a design.** A qualified builder and the local code office decide the design. It is not a structural design. A qualified builder or designer and the local building code office decide dimensions, materials, footings, and permits. Codes differ by place and change over time. The tool checks entered numbers against public values. It does not make a ramp compliant.
 
 ## Problem
